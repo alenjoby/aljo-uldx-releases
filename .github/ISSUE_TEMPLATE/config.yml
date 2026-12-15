@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Check Latest Installer & Release Notes
+    url: https://github.com/alenjoby/aljo-uldx-releases/releases/latest
+    about: Always verify if your issue is already resolved in the latest release.

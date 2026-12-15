@@ -1,0 +1,45 @@
+# Release Changelog
+
+All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
+
+## [1.5.1] - 2026-12-16
+### Improvements & Distribution Polish
+- Neutralized form placeholders and Excel template sample rows across Spare Parts & AOG PDF dialogs for clean multi-station rollout.
+- Added comprehensive public product documentation, release changelog, end-user license, security policy, and GitHub Issue templates.
+
+## [1.5.0] - 2026-12-16
+### Unified 2-Band Senior-Friendly Interface
+- Unified **ULD Control** and **Spare Parts** under a clean 2-band header layout separating workspace navigation & `Ctrl+F` search from clickable KPI filters and plain-English labeled actions.
+- Replaced icon-only Excel buttons in Spare Parts with a matching labeled **`Excel ▾`** dropdown menu (`Import from Excel`, `Export Spares`, `Download Sample Template`).
+- Kept **`Zoom - 100% +`** always visible across every screen including `Accessories` and `Spare Parts`, and moved `Feedback` inside **Settings**.
+
+## [1.4.4] - 2026-12-16
+### Live Master AWB Autocomplete
+- Added instant type-ahead auto-suggest directly inside the **Master AWB (Export AWB)** input box for pre-loaded AWB stock prefixes (`176-`, `267-`, `BTO-`, etc.) plus prefix-aware **Use Next**.
+
+## [1.4.3] - 2026-12-16
+### Searchable AWB Stock Picker
+- Replaced native `<select>` with a searchable **`Pick Stock`** popover capable of smoothly handling 200+ available Master AWB entries without crowding the Add Spare Part form.
+
+## [1.4.2] - 2026-12-16
+### Per-HAWB Destination Column & Clean AOG PDF
+- Added a dedicated `Dest` column directly after `House AWB` in the **Warehouse Stock Release Request Form (AOG)** PDF.
+- Removed oversized red header/footer banner stamps for a cleaner official form layout.
+
+## [1.4.1] - 2026-12-15
+### Dynamic AOG PDF, MAWB Stock Pool & Saved Logos
+- Separated `Master AWB`, `House AWB`, `Req Flight`, `Mov Flight`, `Shipper`, and `Consignee` columns in the AOG PDF with zero-truncation text wrapping, dynamic column sizing, and aligned bottom totals row.
+- Added **Master AWB Numbers Stock Pool** (`AVAILABLE` / `USED` / `VOID`) with IATA Mod-7 check-digit serial generator and automatic assignment/release.
+- Added permanent **Saved PDF Logo Library** in Settings and PDF previews.
+
+## [1.4.0] - 2026-12-14
+### Grouped Master AWB View & Custom Logos
+- Grouped Spare Parts by Master AWB with expandable House AWB breakdown, Shipper/Consignee fields, and uploadable custom PDF header logo.
+
+## [1.3.0] - 2026-12-14
+### Multi-HAWB Splitting & Complete 19-Field Filtering
+- Added single-step Master AWB to Multi-House AWB splitting on Add Spare Part and comprehensive 19-field Spare Parts filter bar.
+
+## [1.0.0 - 1.2.x] - 2026-10-25 to 2026-12-01
+### Core ULD Control Foundation
+- Offline SQLite ULD Register with natural IATA serial sorting, canonical duplicate checks, Flight Routing & Journey trails, Leasing alerts, Accessories stock, Smart Excel import, Signed Handover PDFs, 9,053 offline airports, and auto-updater.

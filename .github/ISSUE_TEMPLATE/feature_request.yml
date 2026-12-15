@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest an aviation workflow improvement, report column, or new capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Area
+      options:
+        - ULD Control
+        - Aircraft Spare Parts
+        - PDF / Excel Reports
+        - UI / Usability / Shortcuts
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe Your Operational Need
+      placeholder: What task are you trying to complete at your station, and how can ALJO ULDX make it faster or clearer?
+    validations:
+      required: true

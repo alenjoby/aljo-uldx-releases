@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a bug, crash, PDF layout glitch, or Excel import issue in ALJO ULDX
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **ALJO ULDX**! Please share clear details so we can reproduce and fix the issue quickly.
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected Workspace / Module
+      options:
+        - ULD Control — Stock / Routing / Leasing
+        - ULD Control — Accessories
+        - Aircraft Spare Parts — Stock / Split HAWB / MAWB Pool
+        - Excel Import / Export
+        - PDF Generation (Handover or AOG Form)
+        - Installer / Auto-Update / Settings
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version (Shown in Settings)
+      placeholder: e.g. v1.5.1
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows Version
+      placeholder: e.g. Windows 11 64-bit
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened & Steps to Reproduce
+      placeholder: |
+        1. Opened ...
+        2. Clicked ...
+        3. Expected X, but saw Y ...
+    validations:
+      required: true

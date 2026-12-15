@@ -1,0 +1,23 @@
+ALJO ULDX End-User Software License
+Copyright (c) 2026 Alen Joby. All rights reserved.
+
+1. GRANT OF LICENSE
+You are granted a free, non-exclusive, non-sublicensable license to download, install,
+and execute the compiled binary distributions of ALJO ULDX ("the Software") on any
+Windows workstation for personal, internal enterprise, or commercial aviation ground
+handling, cargo, and warehouse operations.
+
+2. RESTRICTIONS
+You may not decompile, reverse engineer, repackage, or redistribute modified installers
+or represent the Software as your own original product without prior written permission
+from the copyright holder.
+
+3. LOCAL DATA OWNERSHIP
+All operational data stored by the Software in local SQLite databases, exported Excel
+spreadsheets, backups, and PDF documents remains 100% your property.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT. ALWAYS MAINTAIN REGULAR DATABASE BACKUPS
+USING THE BUILT-IN BACKUP UTILITY IN SETTINGS BEFORE CRITICAL OPERATIONS.
