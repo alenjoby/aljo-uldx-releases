@@ -2,6 +2,11 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.2] - 2026-12-16
+### Bordered IATA Title Boxes & Real-Time Live Preview
+- Framed AWB Charges Matrix row titles inside crisp IATA-standard bordered small title boxes.
+- Fixed live PDF canvas redraw across AWB Maker, AOG Spare Parts PDF, and ULD Handover PDF so every keystroke renders smoothly in real time without flicker or frozen previews.
+
 ## [1.6.1] - 2026-12-16
 ### Fixed
 - Fixed IATA AWB bottom-left Charges Matrix and `WT/VAL` / `Other` labels so vertical borders break cleanly behind centered titles and never cross text.
