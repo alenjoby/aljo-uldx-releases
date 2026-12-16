@@ -2,6 +2,13 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.0] - 2026-12-16
+### Official IATA Air Waybill (MAWB & HAWB) Form Editor / Maker
+- Added dedicated **`AWB Maker`** workspace plus 1-click **Make AWB** pre-fill from Aircraft Spare Parts rows.
+- Editable across every standard IATA box (Header/Prefix/Serial/Copy, Shipper/Consignee/Agent, Accounting, Multi-Carrier Routing & Flights, Multi-Line Goods Table, Prepaid/Collect Charge Matrix, Other Charges, and Digital Signatures).
+- Bounded dynamic **`fitTextInBox`** engine automatically wraps and reduces font size down cleanly so long text never breaks the UI or overflows AWB boxes, with automatic continuation manifest pages for large cargo lists.
+- Supports both **Full IATA Form** (blank A4 paper) and **Pre-Printed Stationery Overlay** (text-only), plus offline draft/issued AWB persistence and MAWB Stock Pool integration.
+
 ## [1.5.1] - 2026-12-16
 ### Improvements & Distribution Polish
 - Neutralized form placeholders and Excel template sample rows across Spare Parts & AOG PDF dialogs for clean multi-station rollout.
