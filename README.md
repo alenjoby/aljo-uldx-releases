@@ -14,7 +14,7 @@
 
 <br />
 
-### [**Download Windows Installer — ALJO ULDX Setup 1.5.1 (.exe)**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.0.exe)
+### [**Download Windows Installer — ALJO ULDX Setup 1.5.1 (.exe)**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.1.exe)
 
 [Quick Start & SmartScreen Guide](#-quick-start--installation) &nbsp;&bull;&nbsp; [Core Modules](#-core-modules) &nbsp;&bull;&nbsp; [System Requirements](#-system-requirements) &nbsp;&bull;&nbsp; [Changelog](CHANGELOG.md) &nbsp;&bull;&nbsp; [Report a Bug](../../issues/new/choose)
 
@@ -74,7 +74,7 @@ Air cargo terminals, GHA stations, and AOG spares desks often rely on fragile sp
 ## Quick Start & Installation
 
 ### Option 1: Fresh Install (Windows 10 / 11 x64)
-1. Download the latest installer: [**ALJO-ULDX-Setup-1.6.0.exe**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.0.exe).
+1. Download the latest installer: [**ALJO-ULDX-Setup-1.6.1.exe**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.1.exe).
 2. Double-click the downloaded `.exe` and follow the setup wizard (`%LOCALAPPDATA%\Programs\aljo-uldx`).
 3. Launch **ALJO ULDX** from your Desktop or Start Menu shortcut.
 

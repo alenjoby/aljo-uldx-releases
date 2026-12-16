@@ -2,6 +2,10 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.1] - 2026-12-16
+### Fixed
+- Fixed IATA AWB bottom-left Charges Matrix and `WT/VAL` / `Other` labels so vertical borders break cleanly behind centered titles and never cross text.
+
 ## [1.6.0] - 2026-12-16
 ### Official IATA Air Waybill (MAWB & HAWB) Form Editor / Maker
 - Added dedicated **`AWB Maker`** workspace plus 1-click **Make AWB** pre-fill from Aircraft Spare Parts rows.
