@@ -2,6 +2,12 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.3] - 2026-12-16
+### Zoom-Proof & Responsive Top Navbar
+- Fixed the top navigation bar breaking or hiding controls when zooming in (`> 100%`): the navbar now stays cleanly locked at its maximum readable `100%` baseline across `110% – 150%` zoom while still scaling down proportionally on zoom-out (`40% – 100%`) and adapting smoothly to window resizes.
+- Tightened Band 1 spacing so all module switchers (`ULD Control`, `Spare Parts`, `AWB Maker`), sub-tabs, search bar, theme switch, and Settings fit comfortably inside the `1280px` default window width.
+- Upgraded the `Excel ▾` dropdown menu to render via viewport portal with pixel-exact zoom alignment.
+
 ## [1.6.2] - 2026-12-16
 ### Bordered IATA Title Boxes & Real-Time Live Preview
 - Framed AWB Charges Matrix row titles inside crisp IATA-standard bordered small title boxes.

@@ -14,7 +14,7 @@
 
 <br />
 
-### [**Download Windows Installer — ALJO ULDX Setup 1.5.1 (.exe)**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.2.exe)
+### [**Download Windows Installer — ALJO ULDX Setup 1.6.3 (.exe)**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.3.exe)
 
 [Quick Start & SmartScreen Guide](#-quick-start--installation) &nbsp;&bull;&nbsp; [Core Modules](#-core-modules) &nbsp;&bull;&nbsp; [System Requirements](#-system-requirements) &nbsp;&bull;&nbsp; [Changelog](CHANGELOG.md) &nbsp;&bull;&nbsp; [Report a Bug](../../issues/new/choose)
 
@@ -27,7 +27,7 @@
 Air cargo terminals, GHA stations, and AOG spares desks often rely on fragile spreadsheets that lose formatting, mis-sort container serials, and mix movement history. **ALJO ULDX** replaces those workbooks with a **fast, 100% offline desktop application** featuring two isolated operational workspaces inside one unified interface:
 
 1. **ULD Control** — Container & pallet stock register, ramp IN/OUT flight routing, leasing & demurrage monitoring, restraint accessories inventory, and signed PDF handover sheets.
-3. **Aircraft Spare Parts & AWB Maker** — Warehouse spares ledger, **Master AWB → Multi-House AWB** splitting & return, pre-loaded **Master AWB Numbers Stock Pool** (with IATA Mod-7 check digits & type-ahead auto-suggest), custom logo library, dynamic **AOG Release PDFs**, and a full **IATA Air Waybill (MAWB / HAWB) Form Editor / Maker** with automatic font scaling and **Full Form / Pre-Printed Overlay** printing.
+2. **Aircraft Spare Parts & AWB Maker** — Warehouse spares ledger, **Master AWB → Multi-House AWB** splitting & return, pre-loaded **Master AWB Numbers Stock Pool** (with IATA Mod-7 check digits & type-ahead auto-suggest), custom logo library, dynamic **AOG Release PDFs**, and a full **IATA Air Waybill (MAWB / HAWB) Form Editor / Maker** with automatic font scaling and **Full Form / Pre-Printed Overlay** printing.
 
 ```
 +--------------------------------------------------------------------------------------+
@@ -74,7 +74,7 @@ Air cargo terminals, GHA stations, and AOG spares desks often rely on fragile sp
 ## Quick Start & Installation
 
 ### Option 1: Fresh Install (Windows 10 / 11 x64)
-1. Download the latest installer: [**ALJO-ULDX-Setup-1.6.2.exe**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.2.exe).
+1. Download the latest installer: [**ALJO-ULDX-Setup-1.6.3.exe**](https://github.com/alenjoby/aljo-uldx-releases/releases/latest/download/ALJO-ULDX-Setup-1.6.3.exe).
 2. Double-click the downloaded `.exe` and follow the setup wizard (`%LOCALAPPDATA%\Programs\aljo-uldx`).
 3. Launch **ALJO ULDX** from your Desktop or Start Menu shortcut.
 
