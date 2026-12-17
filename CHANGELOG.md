@@ -2,6 +2,12 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.4] - 2026-12-17
+### Clean Color-Categorized AWB Editor, Neutral AWB Output & Stock Sync Fix
+- Redesigned **AWB Maker** form layout into spacious 2x2 step tabs (zero truncated labels) and soft color-coded category cards (`Emerald`, `Sky`, `Amber`, `Indigo`), removing redundant copy boxes and collapsing long legal text for senior-friendly clarity.
+- Removed automatic `"AOG"` text from Handling Information and removed app branding from exported AWB PDF metadata.
+- Fixed newly added Master AWB stock numbers not appearing in the AWB Editor when switching views, closing the stock modal, importing 200+ items across new airline prefixes, or typing prefixes manually.
+
 ## [1.6.3] - 2026-12-16
 ### Zoom-Proof & Responsive Top Navbar
 - Fixed the top navigation bar breaking or hiding controls when zooming in (`> 100%`): the navbar now stays cleanly locked at its maximum readable `100%` baseline across `110% – 150%` zoom while still scaling down proportionally on zoom-out (`40% – 100%`) and adapting smoothly to window resizes.
