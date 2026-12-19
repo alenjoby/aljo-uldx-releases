@@ -2,6 +2,11 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.5] - 2026-12-19
+### Show USED Spare Parts AWBs in AWB Maker & Hyphen-Free Search
+- **AWB Maker** now displays both **`AVAILABLE`** and **`USED`** Master AWB numbers assigned from Spare Parts (e.g. `BTO-00003614` / `BTO00003614`), badged clearly as **`Used`**, while keeping **`Use Next:`** strictly on unused **`AVAILABLE`** stock.
+- Made `Pick Stock` and **From Spare Parts** search ignore hyphens and spaces so `BTO00003614` always matches `BTO-00003614`.
+
 ## [1.6.4] - 2026-12-17
 ### Clean Color-Categorized AWB Editor, Neutral AWB Output & Stock Sync Fix
 - Redesigned **AWB Maker** form layout into spacious 2x2 step tabs (zero truncated labels) and soft color-coded category cards (`Emerald`, `Sky`, `Amber`, `Indigo`), removing redundant copy boxes and collapsing long legal text for senior-friendly clarity.
