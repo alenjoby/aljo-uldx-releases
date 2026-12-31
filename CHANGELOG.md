@@ -2,6 +2,11 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.6] - 2026-12-31
+### Smart Type-to-Suggest Autocomplete Across Spare Parts & AWB Maker
+- Repeated details such as **Shipper**, **Consignee**, **Requested / Movement Flight**, **Aircraft Reg**, **Requested By**, **Carrier / Issuer**, **Agent**, **Accounting Info**, and **Handling Info** now automatically suggest previously entered values **only when you start typing** — zero clutter when fields are empty.
+- Suggestions pull live from both your **Spare Parts** ledger and **Saved AWBs** so entries typed once are reusable everywhere.
+
 ## [1.6.5] - 2026-12-19
 ### Show USED Spare Parts AWBs in AWB Maker & Hyphen-Free Search
 - **AWB Maker** now displays both **`AVAILABLE`** and **`USED`** Master AWB numbers assigned from Spare Parts (e.g. `BTO-00003614` / `BTO00003614`), badged clearly as **`Used`**, while keeping **`Use Next:`** strictly on unused **`AVAILABLE`** stock.
