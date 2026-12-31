@@ -2,6 +2,12 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.7] - 2026-12-31
+### Production UI/UX & Warm Graphite Dark Theme Overhaul
+- Unified **Dark Mode** with Light Mode's emerald brand identity using a calm **Warm Graphite (`#111312` / `#181B19`) + Muted Emerald (`#2E9B74`)** palette, subtle hairline borders, and native dark scrollbars/dropdowns.
+- Decluttered **Spare Parts** table rows from 7 cramped icon buttons down to **2 primary buttons (`Release`, `Edit`) + a labeled `⋯` More menu**, removed spreadsheet vertical borders, and aligned numeric columns with `tabular-nums`.
+- Removed duplicate status filter pills between Band 2 KPIs and `FilterBar`, softened dark-mode tints in **AWB Maker**, added an **Unsaved Changes guard** on `New Blank`, and added a **Keyboard Shortcuts** reference card in **Settings**.
+
 ## [1.6.6] - 2026-12-31
 ### Smart Type-to-Suggest Autocomplete Across Spare Parts & AWB Maker
 - Repeated details such as **Shipper**, **Consignee**, **Requested / Movement Flight**, **Aircraft Reg**, **Requested By**, **Carrier / Issuer**, **Agent**, **Accounting Info**, and **Handling Info** now automatically suggest previously entered values **only when you start typing** — zero clutter when fields are empty.
