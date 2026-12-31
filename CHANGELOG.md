@@ -2,6 +2,11 @@
 
 All production Windows releases published for **ALJO ULDX**. Every upgrade preserves existing SQLite data in `%APPDATA%\aljo-uldx\` automatically.
 
+## [1.6.8] - 2026-12-31
+### Contextual `(i)` Help Icons & Interactive First-Run Onboarding Guide
+- Added clickable **`(i)` info popovers** explaining `Mod-7 Check Digit`, `+ Split HAWB`, `Pre-Printed Overlay`, `SCI Code`, `NVD / NCV / NIL`, `CPN Connector`, `Idle > 14 Days`, and `Smart Type-to-Suggest` right where users need clarity.
+- Added a clean 4-step **Quick Start Onboarding Guide** shown once on first launch and reopenable anytime from the top bar **`?`** button or inside **Settings**.
+
 ## [1.6.7] - 2026-12-31
 ### Production UI/UX & Warm Graphite Dark Theme Overhaul
 - Unified **Dark Mode** with Light Mode's emerald brand identity using a calm **Warm Graphite (`#111312` / `#181B19`) + Muted Emerald (`#2E9B74`)** palette, subtle hairline borders, and native dark scrollbars/dropdowns.
